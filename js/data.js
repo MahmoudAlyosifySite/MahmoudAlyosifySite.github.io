@@ -736,6 +736,7 @@ const SITE = {
     {
       name: 'Doaa Sayed Ibrahim',
       avatar: 'img/_web/avatars/doaa.webp',
+      linkedin: 'https://www.linkedin.com/in/doaa-sayed-08a77a209/',
       role: { en: 'Teaching Assistant at New Assiut Technological University | Software Engineer | .NET Backend Developer', ar: 'معيدة في New Assiut Technological University | مهندسة برمجيات | مطوّرة الواجهة الخلفية بـ \u200e.NET' },
       text: {
         en: 'Mahmoud is a good person in teamwork and a very helpful person and he always had new and beautiful ideas. Working with him was of great value. It was adding moral value to each project.',
