@@ -1065,6 +1065,11 @@ html[dir='rtl'] .rec:not(.is-open) .rec__text { max-height: 5.85em; max-height: 
   object-fit: cover;
   background: var(--paper);
 }
+.rec__avatar-link { display: block; width: 40px; height: 40px; border-radius: 50%; }
+.rec__avatar-link .rec__avatar { display: block; transition: box-shadow .2s ease; }
+.rec__avatar-link:hover .rec__avatar,
+.rec__avatar-link:focus-visible .rec__avatar { box-shadow: 0 0 0 2px var(--gold, currentColor); }
+.rec__avatar-link:focus-visible { outline: none; }
 .rec__name { display: block; font-size: var(--fs-sm); font-weight: 600; line-height: 1.35; }
 .rec__role { display: block; margin-top: 2px; font-size: var(--fs-xs); line-height: 1.45; color: var(--ink-3); }
 

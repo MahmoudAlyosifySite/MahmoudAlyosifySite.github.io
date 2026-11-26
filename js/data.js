@@ -616,6 +616,7 @@ const SITE = {
     {
       name: 'Prof. Mona Farouk',
       avatar: 'img/_web/avatars/dr-mona.webp',
+      linkedin: 'https://www.linkedin.com/in/mona-farouk/',
       role: { en: 'Professor of Computer Engineering, Cairo University | Queen\'s Program Director at DEBI & Digilians · Mahmoud\'s mentor', ar: 'أستاذة هندسة الحاسبات، جامعة القاهرة | مديرة برنامج Queen\'s في DEBI وDigilians · مرشدة محمود' },
       text: {
         en: 'Mahmoud is a skilled AI/GenAI Engineer with strong hands-on experience. He combines research depth with engineering discipline and consistently pursues goals independently and reliably',
@@ -625,6 +626,7 @@ const SITE = {
     {
       name: 'Rahatara Ferdousi, PhD',
       avatar: 'img/_web/avatars/rahatara.webp',
+      linkedin: 'https://www.linkedin.com/in/rahatara-ferdousi-phd-764405118/',
       role: { en: 'Applied AI · Mahmoud\'s Generative AI professor', ar: 'دكتوراه ذكاء اصطناعي تطبيقي · أستاذ الذكاء الاصطناعي التوليدي لمحمود' },
       text: {
         en: 'I had the pleasure of teaching Mahmoud in my Generative AI course, and I highly recommend him for any opportunity in the AI and technology space. Mahmoud was an exceptionally active and engaged student who consistently demonstrated strong curiosity and initiative. He not only kept up with rapidly evolving concepts in generative AI but also applied them thoughtfully in discussions and hands-on activities. His ability to connect theoretical ideas with practical implementation stood out throughout the course. What impressed me most was his willingness to explore beyond the basics. He actively contributed to discussions, asked insightful questions, and showed a clear passion for learning and innovation. Mahmoud is a dedicated learner with a growth mindset, and I am confident he will continue to excel in any academic or professional setting. I wish him all the best in his future endeavors.',
@@ -634,6 +636,7 @@ const SITE = {
     {
       name: 'Ahmed Magdy El-Gohary',
       avatar: 'img/_web/avatars/ahmed-el-gohary.webp',
+      linkedin: 'https://www.linkedin.com/in/ahmed-magdy-el-gohary/',
       role: { en: 'Deputy Chief Executive Officer at NEXUS Training Solutions · Mahmoud\'s trainer in the Digilians program', ar: 'نائب الرئيس التنفيذي في NEXUS Training Solutions · مدرّب محمود في برنامج Digilians' },
       text: {
         en: 'I had the pleasure of being the trainer for Mahmoud during the Digiliance program. Throughout the program, he consistently demonstrated strong discipline and commitment to deadlines and deliverables. He has an excellent ability to present ideas clearly and confidently, with well-structured thinking and strong audience awareness. Mahmoud communicates effectively, listens attentively, and contributes positively in team settings. He also shows a solid ability to plan, prioritize, and manage time—often making task lists seem more organized simply by being involved. In addition, he has clear intellectual curiosity and a particular interest in Albert Einstein\'s philosophy and quotations, which is reflected in his analytical and learning approach.',
@@ -643,6 +646,7 @@ const SITE = {
     {
       name: 'Mena Yousef',
       avatar: 'img/_web/avatars/mina-yousef.webp',
+      linkedin: 'https://www.linkedin.com/in/mena-yousef-phd-candidate-m-sc-mba-642831132/',
       role: { en: 'Regional Program Director, Hope for MENA | Senior Project Manager, AUC · Mahmoud\'s direct manager', ar: 'المدير الإقليمي للبرامج في Hope for MENA | مدير مشروعات أول في الجامعة الأمريكية بالقاهرة · المدير المباشر لمحمود' },
       text: {
         en: 'Mahmoud Alyosify, is a wonderful person who consistently exemplifies commitment and professionalism. He has an impressive ability to develop himself, lead teams, and deliver results. He combines practical intelligence with a kind spirit. I highly recommend working with him.',
@@ -652,6 +656,7 @@ const SITE = {
     {
       name: 'Dr. Ibrahim Elsemman',
       avatar: 'img/_web/avatars/dr-ibrahim.webp',
+      linkedin: 'https://www.linkedin.com/in/ibrahim-elsemman-62018a3a/',
       role: { en: 'Assistant Professor, Information Systems — Assiut University', ar: 'أستاذ مساعد، نظم المعلومات — جامعة أسيوط' },
       text: {
         en: 'I know Mahmoud from many points of view; he was one of ideal College of Computers and Information students. During his undergraduate studies, he was a distinguished student and committed to attending all lectures on time and asking many important questions and is characterized by innovation in his own projects and has excellent presentation skills.\n\nAdditionally, he exhibited a remarkable ability to quickly grasp new techniques and concepts, which she expertly applied to his research projects. Moreover, he demonstrated impeccable time management skills and worked seamlessly with his team members.',
@@ -661,6 +666,7 @@ const SITE = {
     {
       name: 'Dr. Islam Taj-Eddin',
       avatar: 'img/_web/avatars/dr-islam.webp',
+      linkedin: 'https://www.linkedin.com/in/islam-taj-eddin-64b07623/',
       role: { en: 'Assistant Professor, Information Technology — Assiut University', ar: 'أستاذ مساعد، تقنية المعلومات — جامعة أسيوط' },
       text: {
         en: 'Mahmoud showed a tremendous technical knowledge and systematic way of approaching problems.',
@@ -668,8 +674,19 @@ const SITE = {
       }
     },
     {
+      name: 'Natalie Monged',
+      avatar: 'img/_web/avatars/natalie-monged.webp',
+      linkedin: 'https://www.linkedin.com/in/nataliemonged',
+      role: { en: 'AI Engineer | M.Sc. in Computing, Queen\'s University · Mahmoud\'s teammate on the SimCLR project', ar: 'مهندسة ذكاء اصطناعي | ماجستير الحوسبة، جامعة Queen\'s · زميلة محمود في فريق مشروع SimCLR' },
+      text: {
+        en: 'I had the pleasure of working alongside Mahmoud on our SimCLR project, and he proved to be an exceptional teammate and a sharp AI/Machine Learning practitioner. Working with contrastive self-supervised learning especially optimizing feature representations on smaller datasets comes with plenty of technical challenges, and Mahmoud consistently approached them with a strong analytical mindset and solid problem-solving skills. Beyond his technical contributions to the model pipeline, data augmentation strategies, and experimentation, he was always collaborative, reliable, and open to sharing insights that helped keep the team moving forward. I highly recommend Mahmoud to any team looking for a dedicated and skilled professional in deep learning and computer vision.',
+        ar: 'كان من دواعي سروري أن أعمل جنبًا إلى جنب مع محمود في مشروعنا SimCLR، وقد أثبت أنه زميل فريق استثنائي وممارس بارع في الذكاء الاصطناعي وتعلّم الآلة. فالعمل على التعلّم التبايني ذاتي الإشراف، ولا سيما تحسين تمثيلات الخصائص على مجموعات بيانات صغيرة، ينطوي على كثير من التحديات التقنية، وقد تعامل معها محمود باستمرار بعقلية تحليلية قوية ومهارات راسخة في حل المشكلات. وإلى جانب إسهاماته التقنية في مسار بناء النموذج واستراتيجيات زيادة البيانات والتجارب، كان دائمًا متعاونًا وموثوقًا ومنفتحًا على مشاركة الأفكار التي ساعدت الفريق على المضي قدمًا. أوصي بشدة بمحمود لأي فريق يبحث عن مهني متفانٍ وماهر في التعلّم العميق والرؤية الحاسوبية.'
+      }
+    },
+    {
       name: 'Nada Essam',
       avatar: 'img/_web/avatars/nada.webp',
+      linkedin: 'https://www.linkedin.com/in/nada-essam-7018211b7/',
       role: { en: 'Teaching Assistant at E-JUST', ar: 'معيدة تدريس في E-JUST' },
       text: {
         en: 'I wholeheartedly recommend Mahmoud for any future leadership positions or professional endeavors. Having had the privilege of working under his guidance as our team leader at Graduation Project Vitalism, throughout our time together, he consistently exhibited strong leadership qualities that inspired our entire team. He possesses a remarkable ability to effectively communicate his vision, sets clear goals, and motivates team members to achieve outstanding results. he isn\'t only knowledgeable in his field but also adepts at fostering a collaborative and positive work environment, one of the aspects I admire most about him is his remarkable problem-solving skills. In the face of challenges, he always seeking innovative solutions. His ability to think critically and make sound decisions has been instrumental in overcoming obstacles and achieving project success. Overall, I am confident that he will continue to excel in any leadership position he undertakes. His exceptional skills, dedication, and positive attitude makes him a true asset to any team or organization. I highly recommend him without hesitation and believe he will undoubtedly achieve great success in his future endeavors.',
@@ -679,6 +696,7 @@ const SITE = {
     {
       name: 'Rahma Yasser',
       avatar: 'img/_web/avatars/rahma.webp',
+      linkedin: 'https://www.linkedin.com/in/rahma-yaser/',
       role: { en: 'Teaching Assistant, Faculty of Computers and Information — Assiut University', ar: 'معيدة في كلية الحاسبات والمعلومات — جامعة أسيوط' },
       text: {
         en: 'Mahmoud is very intelligent student and helpful person. he likes to learn new things and to work with a cooperative team. he is a good leader and a good instructor. he has the ability to help you to understand ambiguous lessons in the college material. I worked with him in 3 projects and it was a valuable experience to work with him.',
@@ -688,6 +706,7 @@ const SITE = {
     {
       name: 'Al_Hassan Mohammed Kamel',
       avatar: 'img/_web/avatars/al-hassan-m-kamel.webp',
+      linkedin: 'https://www.linkedin.com/in/al-hassan-abdelhalim-161476217/',
       role: { en: 'MSc Bioinformatics, Assiut University | Teaching Assistant, Faculty of Computers and Information', ar: 'ماجستير المعلوماتية الحيوية — جامعة أسيوط | معيد في كلية الحاسبات والمعلومات' },
       text: {
         en: 'Mahmoud is a hard worker person who try to address some regions that have less focus. He had participated in a lot of activities related to our field to enrich his knowledge more and more.',
@@ -697,6 +716,7 @@ const SITE = {
     {
       name: 'Nourhan Ahmed',
       avatar: 'img/_web/avatars/nourhan-ahmed.webp',
+      linkedin: 'https://www.linkedin.com/in/nourhan-ahmed-54aba0218/',
       role: { en: 'Teaching Assistant at GIU | Backend Developer', ar: 'معيدة تدريس في GIU | مطوّرة الواجهة الخلفية' },
       text: {
         en: 'Mahmoud is a distinguished person in teamwork. He adds new and unique ideas to any team he participates in. The work was and he does not like to be limited to a certain field, as he likes to participate in all activities and put his mark on it. We participated in the Smart Cities Hackathon and got first place and this is due to his situation The understanding that characterizes the team. We decided to repeat this achievement again. We are now in the same graduation team, hoping to repeat a greater achievement this time. I wish him success in the future.',
@@ -706,6 +726,7 @@ const SITE = {
     {
       name: 'Mohammed Nasser',
       avatar: 'img/_web/avatars/m-nasser.webp',
+      linkedin: 'https://www.linkedin.com/in/mohammed970/',
       role: { en: 'Backend Developer', ar: 'مطوّر الواجهة الخلفية' },
       text: {
         en: 'Mahmoud is a very energetic person with creative thinking and the ability to find innovative solutions to many problems. He is also excellent at programming. Mahmoud is also one of the few who explains the lessons to his colleagues on his YouTube channel. He explains the lessons in a very nice way that does not make you bored while listening to the explanation as he explains in a very simplified manner and Mahmoud is also an excellent leader who has the ability to lead a team on very cool projects. efficiency and tries to guide them in every way so that the final product is in the most wonderful way.\n\nI am grateful and happy to know Mahmoud Sayed Youssef',
@@ -724,6 +745,7 @@ const SITE = {
     {
       name: 'Mina Nashat',
       avatar: 'img/_web/avatars/mina.webp',
+      linkedin: 'https://www.linkedin.com/in/mina-nashat/',
       role: { en: 'Data & Analytics Engineer at Ejada | Python & Django Developer | BI', ar: 'مهندس بيانات وتحليلات في Ejada | مطوّر Python وDjango | ذكاء الأعمال' },
       text: {
         en: 'I am pleased to provide a heartfelt recommendation for Mahmoud. Throughout our four years of close collaboration at the Faculty of Computers and Information, Assiut University, I have observed his unwavering diligence in his work and his consistent efforts to develop his skills and creative problem-solving methods. As a leader, Mahmoud\'s exceptional qualities shine through in his effective management and inspiration of his team, recognizing individual strengths and fostering a positive work environment. His unique perspective and analytical mindset enable him to swiftly address challenges and devise simple yet effective solutions to complex technical problems. Mahmoud\'s dedication to personal and professional growth is evident as he actively seeks opportunities to enhance his knowledge and embrace new technologies. Moreover, his positive and supportive demeanor creates an enjoyable work atmosphere where everyone feels valued and motivated to excel. I have learned significantly from Mahmoud\'s leadership and problem-solving approach, and I highly recommend him for any leadership position, particularly within the software industry. During our collaboration on the graduation project, Vitalism, of which he was the leader, Mahmoud demonstrated his relentless commitment to producing the project with utmost accuracy and creativity. His diligence and determination in finding innovative solutions to the challenges we encountered made him a truly outstanding leader.',

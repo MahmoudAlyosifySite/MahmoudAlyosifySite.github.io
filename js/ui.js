@@ -349,7 +349,9 @@
           </button>
         </div>
         <footer class="rec__who">
-          <img class="rec__avatar" src="${esc(r.avatar)}" alt="${esc(r.name)}" loading="lazy" width="40" height="40" />
+          ${r.linkedin
+            ? `<a class="rec__avatar-link" href="${esc(r.linkedin)}" target="_blank" rel="noopener" aria-label="${esc(r.name)} — LinkedIn"><img class="rec__avatar" src="${esc(r.avatar)}" alt="${esc(r.name)}" loading="lazy" width="40" height="40" /></a>`
+            : `<img class="rec__avatar" src="${esc(r.avatar)}" alt="${esc(r.name)}" loading="lazy" width="40" height="40" />`}
           <span>
             <span class="rec__name">${esc(r.name)}</span>
             <span class="rec__role">${esc(L(r.role))}</span>
