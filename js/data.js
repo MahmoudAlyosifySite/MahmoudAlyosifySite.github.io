@@ -216,7 +216,8 @@ const SITE = {
       coverUrl: 'https://huggingface.co/spaces/mahmoudalyosify/BA',
       links: [
         { label: { en: 'Try it · Space', ar: 'جرّبه · Space' }, url: 'https://huggingface.co/spaces/mahmoudalyosify/BA' },
-        { label: { en: 'Model · Hugging Face', ar: 'النموذج · Hugging Face' }, url: 'https://huggingface.co/mahmoudalyosify/BA' }
+        { label: { en: 'Model · Hugging Face', ar: 'النموذج · Hugging Face' }, url: 'https://huggingface.co/mahmoudalyosify/BA' },
+        { label: { en: 'Paper · arXiv', ar: 'الورقة · arXiv' }, url: 'https://arxiv.org/abs/2612.01343' }
       ]
     },
     {
@@ -440,6 +441,52 @@ const SITE = {
       bibtex: '@misc{alyosify2026beyond,\n  title         = {Beyond Truncation: When Can {LLMs} Safely Omit Generated Text?},\n  author        = {Alyosify, Mahmoud and Imbabi, Mirna and Elkhamisi, Eman},\n  year          = {2026},\n  eprint        = {2611.08975},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  url           = {https://arxiv.org/abs/2611.08975},\n  note          = {Accepted at ACLing 2026; to appear in Procedia Computer Science}\n}'
     },
     {
+      id: 'arXiv:2612.02929',
+      title: 'Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets',
+      authors: ['Mahmoud Alyosify', 'Mirna Imbabi', 'Natalie Nashed', 'Hazem M. Abbas'],
+      me: 0,
+      kind: { en: 'Submitted · Neural Networks', ar: 'مقدَّمة · مجلة Neural Networks' },
+      field: { en: 'cs.CV · cs.LG · Vision & ML', ar: 'cs.CV · cs.LG · الرؤية الحاسوبية وتعلّم الآلة' },
+      date: { en: '2 Dec 2026', ar: '2 ديسمبر 2026' },
+      extent: { en: '37 pages · 4 figures', ar: '37 صفحة · 4 أشكال' },
+      venue: { en: 'Submitted to the Neural Networks journal (with Dr. Hazem M. Abbas) · arXiv preprint arXiv:2612.02929', ar: 'مقدَّمة للنشر في مجلة Neural Networks (مع د. حازم عباس) · نسخة أولية arXiv:2612.02929' },
+      summary: {
+        en: 'When labeled data are scarce and unlabeled images plentiful, should labels enter the contrastive loss during pretraining or wait until afterwards? Using a compute-matched 2×2 design across CIFAR-10, CIFAR-100, STL-10 and Tiny-ImageNet comparing SimCLR and SupCon on equal gradient steps, the paper shows that labels inside the loss buy early speed rather than a better endpoint (with 10% of CIFAR-10 labels, SupCon leads SimCLR by 13.3 points at 970 steps but trails by 6.6 points at 97,000 steps), and that evaluation protocols using unavailable labels reverse the ranking. Given enough pretraining, scarce labels are better kept out of the contrastive loss and spent afterwards in semi-supervised training.',
+        ar: 'عندما تكون البيانات الموسومة شحيحة والصور غير الموسومة وفيرة، هل ينبغي إدخال التسميات داخل دالة الفقد التبايني أثناء التدريب المسبق أم تأجيلها لما بعده؟ عبر تصميم متكافئ الحوسبة (2×2) على CIFAR-10 وCIFAR-100 وSTL-10 وTiny-ImageNet لمقارنة SimCLR وSupCon بالعدد نفسه من خطوات التدرّج، تُثبت الورقة أن إدخال التسميات في التدريب التبايني يمنح سرعة مبكرة لا نقطة نهاية أفضل (فمع 10% من تسميات CIFAR-10 يتقدّم SupCon بـ 13.3 نقطة عند 970 خطوة ثم يتأخر بـ 6.6 نقاط عند 97,000 خطوة)، وأن بروتوكولات التقييم التي تعتمد على تسميات غير متاحة تعكس الترتيب الحقيقي. ومع تدريب مسبق كافٍ، يكون الأفضل إبقاء التسميات الشحيحة خارج دالة الفقد التبايني وإنفاقها لاحقًا في التعلّم شبه الخاضع للإشراف.'
+      },
+      cover: 'scarce-labels',
+      url: 'https://arxiv.org/abs/2612.02929',
+      links: [
+        { label: { en: 'arXiv', ar: 'arXiv' }, url: 'https://arxiv.org/abs/2612.02929' },
+        { label: { en: 'PDF', ar: 'PDF' }, url: 'https://arxiv.org/pdf/2612.02929' },
+        { label: { en: 'Code', ar: 'الكود' }, url: 'https://github.com/MahmoudAlyosify1/scarce-labels-contrastive', icon: 'github' }
+      ],
+      bibtex: '@misc{alyosify2026scarce,\n  title         = {Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets},\n  author        = {Alyosify, Mahmoud and Imbabi, Mirna and Nashed, Natalie and Abbas, Hazem M.},\n  year          = {2026},\n  eprint        = {2612.02929},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2612.02929},\n  note          = {Submitted to Neural Networks}\n}'
+    },
+    {
+      id: 'arXiv:2612.01343',
+      title: 'BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning',
+      authors: ['Mahmoud Alyosify'],
+      me: 0,
+      kind: { en: 'Submitted · VarDial 2027', ar: 'مقدَّمة · VarDial 2027' },
+      field: { en: 'cs.SD · cs.CL · eess.AS · Speech & NLP', ar: 'cs.SD · cs.CL · eess.AS · الكلام واللغة' },
+      date: { en: '1 Dec 2026', ar: '1 ديسمبر 2026' },
+      extent: { en: '21 pages · 1 figure · 11 tables', ar: '21 صفحة · شكل واحد · 11 جدولًا' },
+      venue: { en: 'Submitted to VarDial 2027 (Workshop on NLP for Similar Languages, Varieties and Dialects) · arXiv preprint arXiv:2612.01343', ar: 'مقدَّمة للنشر في ورشة VarDial 2027 (معالجة اللغات المتقاربة واللهجات) · نسخة أولية arXiv:2612.01343' },
+      summary: {
+        en: 'Standard zero-shot voice-cloning metrics — ASR character error rate (CER), speaker similarity and predicted quality — miss what listeners notice first in a dialect. Evaluating seven open models across nine configurations on colloquial Egyptian Arabic, choosing by lowest CER or highest similarity picks a Chatterbox model that fails the Egyptian dialect bar in 93–99% of bootstrap resamples; across two independent dialect classifiers and a blind test with 18 native listeners (3.83 vs. 1.96 on a five-point Egyptian scale), VoxCPM2 preserves the dialect (85% vs. 26% Egyptian). Built on unmodified VoxCPM2 weights, BA adds Egyptian number normalisation, a loanword policy, automatic Whisper reference transcription, reference screening and checked chunked generation with AudioSeal watermarking — cutting CER from 0.060 to 0.029 and raising speaker similarity from 0.710 to 0.768 while keeping the Egyptian dialect.',
+        ar: 'المقاييس القياسية لاستنساخ الصوت (معدل خطأ الحروف CER، وتشابه المتحدث، والجودة المتوقعة) تغفل ما يلاحظه المستمع أولًا في اللهجة. عند تقييم سبعة نماذج مفتوحة بتسعة إعدادات على العامية المصرية، يختار المعيار التقليدي نموذج Chatterbox رغم إخفاقه في اختبار اللهجة المصرية في 93–99% من العينات؛ بينما يثبت مصنّفا لهجات مستقلان واختبار أعمى شارك فيه 18 متحدثًا مصريًا أصليًا (3.83 مقابل 1.96 من 5) تفوّق VoxCPM2 في الحفاظ على اللهجة (85% مقابل 26%). وباعتماده على أوزان VoxCPM2 دون تعديل، يضيف محرّك BA تطبيع الأرقام المصرية وسياسة الكلمات الدخيلة والتفريغ التلقائي للمرجع وفحصه والتوليد المقطعي المفحوص مع علامة AudioSeal المائية — ليخفض CER من 0.060 إلى 0.029 ويرفع تشابه المتحدث من 0.710 إلى 0.768 مع الحفاظ على اللهجة المصرية.'
+      },
+      cover: 'ba-paper',
+      url: 'https://arxiv.org/abs/2612.01343',
+      links: [
+        { label: { en: 'arXiv', ar: 'arXiv' }, url: 'https://arxiv.org/abs/2612.01343' },
+        { label: { en: 'PDF', ar: 'PDF' }, url: 'https://arxiv.org/pdf/2612.01343' },
+        { label: { en: 'Demo · Space', ar: 'جرّبه · Space' }, url: 'https://huggingface.co/spaces/mahmoudalyosify/BA' }
+      ],
+      bibtex: '@misc{alyosify2026ba,\n  title         = {{BA}: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning},\n  author        = {Alyosify, Mahmoud},\n  year          = {2026},\n  eprint        = {2612.01343},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.SD},\n  url           = {https://arxiv.org/abs/2612.01343},\n  note          = {Submitted to VarDial 2027}\n}'
+    },
+    {
       id: 'arXiv:2611.04107',
       title: 'Say Less, Mean Better: Training-Free Verbosity Control for Language Models',
       authors: ['Mahmoud Alyosify', 'Mirna Imbabi', 'Eman Elkhamisi', 'Rahatara Ferdousi'],
@@ -550,6 +597,44 @@ const SITE = {
 
   /* ── Achievements ───────────────────────────────────────── */
   achievements: [
+    {
+      icon: '🔬',
+      title: { en: 'Submitted Paper to Neural Networks Journal (with Dr. Hazem M. Abbas)', ar: 'تقديم ورقة بحثية إلى مجلة Neural Networks (مع د. حازم عباس)' },
+      meta:  { en: 'Dec 2026 · Journal Submission · arXiv:2612.02929', ar: 'ديسمبر 2026 · تقديم لمجلة علمية · arXiv:2612.02929' },
+      desc: {
+        en: 'Submitted a new research paper — "Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets" — with Dr. Hazem M. Abbas, Mirna Imbabi and Natalie Nashed to the Neural Networks journal.',
+        ar: 'تقديم ورقة بحثية جديدة بعنوان «Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets» مع د. حازم عباس وميرنا إمبابي وناتالي ناشد للنشر في مجلة Neural Networks.'
+      },
+      links: [
+        { label: { en: 'Paper · arXiv:2612.02929', ar: 'الورقة · arXiv:2612.02929' }, url: 'https://arxiv.org/abs/2612.02929' },
+        { label: { en: 'Code · GitHub', ar: 'الكود · GitHub' }, url: 'https://github.com/MahmoudAlyosify1/scarce-labels-contrastive' }
+      ]
+    },
+    {
+      icon: '🎙️',
+      title: { en: 'BA Paper Submitted to VarDial 2027', ar: 'تقديم ورقة BA البحثية إلى ورشة VarDial 2027' },
+      meta:  { en: 'Dec 2026 · Workshop Submission · arXiv:2612.01343', ar: 'ديسمبر 2026 · تقديم لورشة علمية · arXiv:2612.01343' },
+      desc: {
+        en: 'Submitted the BA research paper — "BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning" — to VarDial 2027.',
+        ar: 'تقديم الورقة البحثية الخاصة بنموذج BA بعنوان «BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning» إلى ورشة VarDial 2027.'
+      },
+      links: [
+        { label: { en: 'Paper · arXiv:2612.01343', ar: 'الورقة · arXiv:2612.01343' }, url: 'https://arxiv.org/abs/2612.01343' },
+        { label: { en: 'Demo · Space', ar: 'التجربة · Space' }, url: 'https://huggingface.co/spaces/mahmoudalyosify/BA' }
+      ]
+    },
+    {
+      icon: '📄',
+      title: { en: '4 Research Papers Published on arXiv', ar: '4 أوراق بحثية منشورة على arXiv' },
+      meta:  { en: 'Nov – Dec 2026 · arXiv (cs.CL · cs.CV · cs.LG · cs.SD · eess.AS)', ar: 'نوفمبر – ديسمبر 2026 · arXiv' },
+      desc: {
+        en: 'Four preprints published on arXiv covering LLM inference efficiency (MinimalLM and Beyond Truncation, accepted at ACLing 2026), contrastive representation learning under scarce labels (submitted to Neural Networks), and Egyptian Arabic voice cloning (BA, submitted to VarDial 2027).',
+        ar: 'نشر 4 أوراق بحثية على arXiv تغطي كفاءة استدلال النماذج اللغوية (MinimalLM وBeyond Truncation المقبولة في ACLing 2026)، والتعلّم التبايني مع ندرة التسميات (مقدَّمة لمجلة Neural Networks)، واستنساخ الصوت بالعامية المصرية (BA المقدَّمة في VarDial 2027).'
+      },
+      links: [
+        { label: { en: 'All 4 papers on arXiv', ar: 'جميع الأوراق على arXiv' }, url: 'https://arxiv.org/search/cs?searchtype=author&query=Alyosify,+M' }
+      ]
+    },
     {
       icon: '🥇',
       title: { en: '1st Place — Smart Cities Hackathon 2022', ar: 'المركز الأول — Smart Cities Hackathon 2022' },

@@ -655,6 +655,88 @@ const ART = {
     s += mono(kx + (n * (cw + gap) - gap) / 2, ky + 52, 'KV CACHE · GENERATION UNCHANGED', 13, 0.7, 'middle');
     return s;
   },
+
+  /* scarce-labels — SupCon leads early at 970 steps, SimCLR wins with compute */
+  'scarce-labels'() {
+    reseed(41);
+    let s = dust(60);
+    const x0 = 730, x1 = 1480, yb = 670, yt = 210;
+    s += mono(x0, 154, 'EQUAL COMPUTE · 2×2 DESIGN · 10% LABELS', 14, 0.65);
+    s += line(x0, yb, x1, yb, 0.5, 1.3) + line(x0, yt - 20, x0, yb, 0.5, 1.3);
+    for (let y = yb - 110; y >= yt; y -= 110) s += line(x0, y, x1, y, 0.1, 1);
+    const steps = [[x0 + 80, '970 STEPS'], [x0 + 375, '9,700'], [x1 - 50, '97,000 STEPS']];
+    steps.forEach(([x, lbl]) => {
+      s += `<path d="M${x} ${yt - 10}V${yb}" stroke="${GOLD}" stroke-width="1" stroke-dasharray="4 6" opacity=".3"/>`;
+      s += mono(x, yb + 34, lbl, 13, 0.65, 'middle');
+    });
+    // SupCon: fast start, plateaus below SimCLR at full compute
+    const sup = [[x0 + 20, 560], [x0 + 80, 355], [x0 + 220, 320], [x0 + 375, 315], [x0 + 560, 325], [x1 - 50, 338]];
+    // SimCLR: slower start, overtakes and finishes ahead
+    const sim = [[x0 + 20, 610], [x0 + 80, 470], [x0 + 220, 350], [x0 + 375, 290], [x0 + 560, 248], [x1 - 50, 224]];
+    const pathOf = (pts) => pts.map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join('');
+    s += `<path d="${pathOf(sup)}" fill="none" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 6" opacity=".75"/>`;
+    s += `<path d="${pathOf(sim)}" fill="none" stroke="${PALE}" stroke-width="7" opacity=".18" filter="url(#g-soft)"/>`;
+    s += `<path d="${pathOf(sim)}" fill="none" stroke="${PALE}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`;
+    sup.forEach(([x, y]) => { s += `<circle cx="${x}" cy="${y}" r="4" fill="#0B0B0C" stroke="${GOLD}" stroke-width="1.5"/>`; });
+    sim.forEach(([x, y]) => { s += glow(x, y, 0.9, 0.95); });
+    // crossover & gap annotations
+    s += mono(x0 + 68, 306, '+13.3 SUPCON', 13, 0.85, 'start', GOLD_INK);
+    s += mono(x1 - 55, 200, 'SIMCLR +6.6', 14, 0.95, 'end', PALE);
+    s += mono(x1 - 55, 368, 'SUPCON', 13, 0.65, 'end', GOLD_INK);
+    // scarce labels parked outside pretraining -> applied afterwards
+    s += `<rect x="730" y="736" width="350" height="54" rx="4" fill="#111113" stroke="${GOLD}" stroke-width="1.2" opacity=".75"/>`;
+    s += mono(905, 769, 'PRETRAIN LABEL-FREE', 13, 0.8, 'middle', GOLD_INK);
+    s += arrow(1090, 763, 1140, 763, 0.85);
+    s += `<rect x="1150" y="736" width="330" height="54" rx="4" fill="${GOLD}" fill-opacity=".14" stroke="${PALE}" stroke-width="1.5"/>`;
+    s += mono(1315, 769, 'SEMI-SUPERVISED AFTER', 13, 0.95, 'middle', PALE);
+    s += mono(1105, 836, 'arXiv:2612.02929 · cs.CV · cs.LG', 14, 0.65, 'middle');
+    return s;
+  },
+
+  /* ba-paper — standard CER misses Egyptian dialect; BA fixes CER while keeping VoxCPM2's dialect */
+  'ba-paper'() {
+    reseed(43);
+    let s = dust(60);
+    const x0 = 740, w = 740;
+    s += mono(x0, 152, 'COLLOQUIAL EGYPTIAN ARABIC · 7 OPEN MODELS', 14, 0.65);
+    // two comparison cards: Standard CER vs. Dialect Bar
+    s += `<rect x="${x0}" y="186" width="340" height="280" rx="4" fill="#111113" stroke="${GOLD}" stroke-width="1.2" opacity=".7"/>`;
+    s += mono(x0 + 24, 224, 'STANDARD METRICS (CER)', 13, 0.75);
+    s += line(x0 + 24, 240, x0 + 316, 240, 0.25, 1);
+    s += mono(x0 + 24, 286, 'VOXCPM2', 13, 0.75, 'start', PALE);
+    s += `<rect x="${x0 + 24}" y="302" width="180" height="18" rx="2" fill="${GOLD}" fill-opacity=".3" stroke="${GOLD}" stroke-width="1"/>`;
+    s += mono(x0 + 216, 316, '0.060', 13, 0.8, 'start', PALE);
+    s += mono(x0 + 24, 366, 'CHATTERBOX V3', 13, 0.65);
+    s += `<rect x="${x0 + 24}" y="382" width="176" height="18" rx="2" fill="none" stroke="${GOLD}" stroke-width="1" stroke-dasharray="4 4" opacity=".8"/>`;
+    s += mono(x0 + 212, 396, 'TIED · CHOSEN', 12, 0.7);
+    s += mono(x0 + 24, 444, 'FAILS DIALECT BAR 93–99%', 12, 0.65);
+
+    const x2 = x0 + 380;
+    s += `<rect x="${x2}" y="186" width="360" height="280" rx="4" fill="#111113" stroke="${PALE}" stroke-width="1.5"/>`;
+    s += mono(x2 + 24, 224, 'NATIVE DIALECT CHECK', 13, 0.9, 'start', PALE);
+    s += line(x2 + 24, 240, x2 + 336, 240, 0.4, 1);
+    s += mono(x2 + 24, 286, 'VOXCPM2 · EGYPTIAN', 13, 0.9, 'start', PALE);
+    s += `<rect x="${x2 + 24}" y="302" width="265" height="20" rx="2" fill="url(#g-gold)"/>`;
+    s += mono(x2 + 300, 317, '85%', 14, 0.95, 'start', PALE);
+    s += mono(x2 + 24, 366, 'CHATTERBOX V3', 13, 0.65);
+    s += `<rect x="${x2 + 24}" y="382" width="82" height="20" rx="2" fill="none" stroke="${GOLD}" stroke-width="1.2" stroke-dasharray="4 4" opacity=".65"/>`;
+    s += mono(x2 + 118, 397, '26%', 13, 0.7);
+    s += mono(x2 + 24, 444, '18 NATIVE LISTENERS: 3.83 VS 1.96', 11.5, 0.85, 'start', PALE);
+
+    // BA inference-time engine below
+    s += arrow(x0 + 370, 480, x0 + 370, 526, 0.85);
+    s += `<rect x="${x0}" y="538" width="${w}" height="154" rx="4" fill="#0E0E10" stroke="${PALE}" stroke-width="1.5"/>`;
+    s += mono(x0 + 28, 578, 'BA ENGINE · VOXCPM2 WEIGHTS UNCHANGED', 14, 0.9, 'start', PALE);
+    const chips = ['WHISPER TRANSCRIPT', 'ARZ NUMBERS & LOANWORDS', 'AUDIOSEAL WATERMARK'];
+    chips.forEach((lbl, i) => {
+      const cx = x0 + 28 + i * 234;
+      s += `<rect x="${cx}" y="598" width="218" height="36" rx="3" fill="${GOLD}" fill-opacity=".12" stroke="${GOLD}" stroke-width="1"/>`;
+      s += mono(cx + 109, 621, lbl, 11, 0.85, 'middle', PALE);
+    });
+    s += mono(x0 + 28, 668, 'CER 0.060 → 0.029   ·   SPEAKER SIMILARITY 0.710 → 0.768', 13, 0.85, 'start', GOLD_INK);
+    s += mono(x0 + w / 2, 764, 'arXiv:2612.01343 · cs.SD · cs.CL · VarDial 2027', 14, 0.65, 'middle');
+    return s;
+  },
 };
 
 /* ── the covers ───────────────────────────────────────────── */
@@ -672,6 +754,8 @@ const COVERS = [
   { slug: 'vitalism', no: '11', kicker: 'Graduation project · Grade A+', title: 'Vitalism Solution', sub: 'Contactless vital signs via rPPG', hook: 'Contactless', hookSize: 104, cap: 'vital signs from video · Imagine Cup semi-finalist' },
   { slug: 'paper', no: 'arXiv', kicker: 'Paper · cs.CL · 2026', title: 'Say Less, Mean Better', sub: 'Training-free verbosity control for language models', hook: '47.6%', cap: 'fewer tokens · 19–68% faster · nothing cut off', titleSize: 68 },
   { slug: 'beyond-truncation', no: 'arXiv', kicker: 'Paper · cs.CL · 2026', title: 'Beyond Truncation?', sub: 'Entailment-licensed elision in LLM decoding', hook: '59% → 1 in 10', hookSize: 96, cap: 'harmful elisions, before and after scoping the licence', titleSize: 72 },
+  { slug: 'scarce-labels', no: 'arXiv', kicker: 'Paper · cs.CV · cs.LG · 2026', title: 'Where Do Scarce Labels Belong?', sub: 'Contrastive pretraining under equal compute and realistic label budgets', hook: '+13.3 → −6.6', hookSize: 102, cap: 'SupCon vs. SimCLR at 970 vs. 97,000 steps · Neural Networks', titleSize: 58 },
+  { slug: 'ba-paper', no: 'arXiv', kicker: 'Paper · cs.SD · cs.CL · 2026', title: 'BA: Right Words, Wrong Dialect', sub: 'Standard metrics pick the wrong model for Egyptian Arabic voice cloning', hook: '85% vs. 26%', hookSize: 108, cap: 'Egyptian dialect fidelity · CER 0.060 → 0.029 · VarDial 2027', titleSize: 58 },
 ];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
