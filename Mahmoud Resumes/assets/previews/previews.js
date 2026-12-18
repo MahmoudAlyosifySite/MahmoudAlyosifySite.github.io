@@ -1,67 +1,67 @@
 /* Built by tools/build-cv-previews.mjs — do not edit by hand. */
 window.CV_PREVIEWS = {
   "01-llm-generative-ai-engineer.pdf": {
-    "v": "7837880b",
+    "v": "9cb654ec",
     "pages": 2
   },
   "02-machine-learning-engineer.pdf": {
-    "v": "18802c62",
+    "v": "9dea3b62",
     "pages": 2
   },
   "03-computer-vision-engineer.pdf": {
-    "v": "bcd32f05",
+    "v": "a2e03448",
     "pages": 2
   },
   "04-reinforcement-learning-engineer.pdf": {
-    "v": "27994b5a",
+    "v": "7957db22",
     "pages": 2
   },
   "05-ai-research-engineer.pdf": {
-    "v": "556af6f3",
+    "v": "c848b0b4",
     "pages": 2
   },
   "06-edge-and-efficient-ai-engineer.pdf": {
-    "v": "f2edb755",
+    "v": "daf08ffb",
     "pages": 2
   },
   "07-ai-agent-systems-engineer.pdf": {
-    "v": "73e4732e",
+    "v": "89ed57a4",
     "pages": 2
   },
   "08-nlp-engineer.pdf": {
-    "v": "54aaf5e0",
+    "v": "23e1ea41",
     "pages": 2
   },
   "09-data-scientist.pdf": {
-    "v": "704d0f99",
+    "v": "55cf1de6",
     "pages": 2
   },
   "10-ai-security-and-threat-intelligence-engineer.pdf": {
-    "v": "0b4b81b8",
+    "v": "e0316cfb",
     "pages": 2
   },
   "11-mlops-and-cloud-ai-engineer.pdf": {
-    "v": "9f78eb4d",
+    "v": "d98384d1",
     "pages": 2
   },
   "12-software-engineer.pdf": {
-    "v": "99fa7f26",
+    "v": "41806f00",
     "pages": 2
   },
   "13-ai-instructor-and-technical-trainer.pdf": {
-    "v": "34bb71c6",
+    "v": "344795fb",
     "pages": 2
   },
   "14-academic-cv-phd-scholarship.pdf": {
-    "v": "b58d7047",
+    "v": "9b2a92f1",
     "pages": 2
   },
   "15-volunteering-fellowships-and-exchange-programmes.pdf": {
-    "v": "1b03b56a",
+    "v": "9f4a3b63",
     "pages": 2
   },
   "general-cv.pdf": {
-    "v": "f2cb2fc2",
+    "v": "c3a53b7e",
     "pages": 2
   }
 };
