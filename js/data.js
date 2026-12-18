@@ -769,6 +769,15 @@ const SITE = {
       }
     },
     {
+      name: 'Mirna Imbabi',
+      avatar: 'img/_web/avatars/mirna.webp',
+      role: { en: 'AI Engineer | Generative AI | LLMs | AWS Certified Machine Learning Engineer & Cloud Practitioner | MSc, Queen\'s University · Mahmoud\'s teammate on several projects', ar: 'مهندسة ذكاء اصطناعي | الذكاء الاصطناعي التوليدي | النماذج اللغوية الكبيرة | حاصلة على شهادتي AWS Certified Machine Learning Engineer وCloud Practitioner | ماجستير، جامعة Queen\'s · زميلة محمود في عدة مشروعات' },
+      text: {
+        en: 'I\u2019ve had the pleasure of working with Mahmoud on several projects, and throughout our collaboration, he has consistently impressed me with his ambition, dedication, and drive to deliver outstanding results.\n\nWhat truly sets Mahmoud apart is his ability to go beyond expectations. He doesn\u2019t just complete what\u2019s required; he always finds a way to add his own creative touch, bring new ideas to the table, and make every project better.\n\nHe is someone who constantly pushes boundaries, takes initiative, and strives for excellence. I genuinely enjoyed working with him and would highly recommend him to anyone looking for a talented, ambitious, and driven professional.',
+        ar: 'كان من دواعي سروري العمل مع محمود في عدة مشروعات، وطوال تعاوننا أبهرني باستمرار بطموحه وتفانيه وحرصه على تحقيق نتائج متميزة.\n\nوما يميّز محمود حقًا قدرته على تجاوز التوقعات؛ فهو لا يكتفي بإنجاز المطلوب، بل يجد دائمًا طريقة ليضيف لمسته الإبداعية الخاصة، ويطرح أفكارًا جديدة، ويجعل كل مشروع أفضل.\n\nإنه شخص يتخطى الحدود باستمرار، ويبادر، ويسعى إلى التميّز. استمتعت حقًا بالعمل معه، وأوصي به بشدة لأي جهة تبحث عن مهني موهوب وطموح ومثابر.'
+      }
+    },
+    {
       name: 'Nada Essam',
       avatar: 'img/_web/avatars/nada.webp',
       linkedin: 'https://www.linkedin.com/in/nada-essam-7018211b7/',

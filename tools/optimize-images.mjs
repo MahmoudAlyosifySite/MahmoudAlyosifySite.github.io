@@ -42,7 +42,7 @@ async function isStale(src, dest) {
   return a.mtimeMs > b.mtimeMs;
 }
 
-async function derive(src, dest, max, quality, { square = false } = {}) {
+async function derive(src, dest, max, quality, { square = false, extract = null } = {}) {
   await fs.mkdir(path.dirname(dest), { recursive: true });
 
   const srcSize = (await fs.stat(src)).size;
@@ -54,8 +54,9 @@ async function derive(src, dest, max, quality, { square = false } = {}) {
     return;
   }
 
-  await sharp(src, { failOn: 'none' })
-    .rotate()                       // honour EXIF orientation
+  let img = sharp(src, { failOn: 'none' }).rotate();   // honour EXIF orientation
+  if (extract) img = img.extract(extract);              // a region of the photo, e.g. the face
+  await img
     .resize(square
       ? { width: max, height: max, fit: 'cover', position: 'centre' }      // a thumbnail: the same crop the page makes
       : { width: max, height: max, fit: 'inside', withoutEnlargement: true })
@@ -116,13 +117,15 @@ async function run() {
   }
 
   /* ── People who wrote a recommendation — shown at 40px ─── */
-  const people = ['dr_Mona.jpeg', 'Ahmed El-Gohary.png', 'Mina_Yousef.jpeg', 'Natalie Monged.png', 'Rahatara.png', 'Dr_Ibrahim.jpg', 'Dr_Islam.jpg', 'Nada.png', 'Mina.jpg', 'Nourhan Ahmed.jpg',
+  const people = ['dr_Mona.jpeg', 'Ahmed El-Gohary.png', 'Mina_Yousef.jpeg', 'Natalie Monged.png', 'Mirna.jpeg', 'Rahatara.png', 'Dr_Ibrahim.jpg', 'Dr_Islam.jpg', 'Nada.png', 'Mina.jpg', 'Nourhan Ahmed.jpg',
     'Rahma.jpg', 'Al_Hassan.M. Kamel.jpg', 'M_Nasser.jpg', 'Doaa.jpg', 'Moataz.jpg'];
+  // A photo taken from further away is cropped to the face first, so it reads at 40px.
+  const faces = { 'Mirna.jpeg': { left: 120, top: 40, width: 150, height: 150 } };
   const slug = (f) => f.toLowerCase().replace(/\.[^.]+$/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   console.log(`Recommenders  — ${people.length} photo(s)`);
   for (const f of people) {
     const src = path.join(ROOT, 'img', f);
-    if (existsSync(src)) await derive(src, path.join(ROOT, 'img', '_web', 'avatars', `${slug(f)}.webp`), 96, 82, { square: true });
+    if (existsSync(src)) await derive(src, path.join(ROOT, 'img', '_web', 'avatars', `${slug(f)}.webp`), 96, 82, { square: true, extract: faces[f] || null });
   }
 
   /* ── Degree documents — open as pop-ups from the About list: the BSc
