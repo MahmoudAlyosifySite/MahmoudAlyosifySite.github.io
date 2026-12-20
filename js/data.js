@@ -771,6 +771,7 @@ const SITE = {
     {
       name: 'Mirna Imbabi',
       avatar: 'img/_web/avatars/mirna.webp',
+      linkedin: 'https://www.linkedin.com/in/mirna-embaby/',
       role: { en: 'AI Engineer | Generative AI | LLMs | AWS Certified Machine Learning Engineer & Cloud Practitioner | MSc, Queen\'s University · Mahmoud\'s teammate on several projects', ar: 'مهندسة ذكاء اصطناعي | الذكاء الاصطناعي التوليدي | النماذج اللغوية الكبيرة | حاصلة على شهادتي AWS Certified Machine Learning Engineer وCloud Practitioner | ماجستير، جامعة Queen\'s · زميلة محمود في عدة مشروعات' },
       text: {
         en: 'I\u2019ve had the pleasure of working with Mahmoud on several projects, and throughout our collaboration, he has consistently impressed me with his ambition, dedication, and drive to deliver outstanding results.\n\nWhat truly sets Mahmoud apart is his ability to go beyond expectations. He doesn\u2019t just complete what\u2019s required; he always finds a way to add his own creative touch, bring new ideas to the table, and make every project better.\n\nHe is someone who constantly pushes boundaries, takes initiative, and strives for excellence. I genuinely enjoyed working with him and would highly recommend him to anyone looking for a talented, ambitious, and driven professional.',
